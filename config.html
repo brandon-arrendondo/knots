@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>knots.toml &amp; Inline Suppression &mdash; Knots  documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
@@ -168,7 +168,7 @@ language’s own comment syntax (<code class="docutils literal notranslate"><spa
 <p><strong>Single-line</strong> — suppresses one metric for the function containing (or
 immediately following) the comment:</p>
 <div class="highlight-rust notranslate"><div class="highlight"><pre><span></span><span class="c1">// tools:suppress knots:cognitive JUSTIFICATION:&quot;legacy dispatch table; reviewed exception&quot;</span>
-<span class="k">fn</span> <span class="nf">big_function</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="cm">/* ... */</span><span class="w"> </span><span class="p">}</span>
+<span class="k">fn</span><span class="w"> </span><span class="nf">big_function</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="cm">/* ... */</span><span class="w"> </span><span class="p">}</span>
 </pre></div>
 </div>
 <p><strong>Block region</strong> — suppresses every knots metric for everything between the

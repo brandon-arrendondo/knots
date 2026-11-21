@@ -223,6 +223,22 @@ Measures how difficult code is to understand, with higher weight for nesting
 and structural complexity. Based on the
 `G. Ann Campbell / SonarSource specification <https://www.sonarsource.com/resources/cognitive-complexity/>`_.
 
+"Difficult to understand" is the specification's aim. The evidence that it
+tracks human understanding is mixed. A meta-analysis by Muñoz Barón,
+Wyrich and Wagner (ESEM 2020,
+`doi:10.1145/3382494.3410636 <https://doi.org/10.1145/3382494.3410636>`_)
+found that Cognitive Complexity correlates with comprehension time and
+with developers' ratings of understandability, with mixed results for
+whether they understood the code correctly. Scalabrino et al. (IEEE TSE
+47(3), 2021,
+`doi:10.1109/TSE.2019.2901468 <https://doi.org/10.1109/TSE.2019.2901468>`_)
+tested 121 metrics against six measures of how well developers understood
+50 Java methods; none, cyclomatic complexity and nesting among them,
+reached even a medium correlation. Cognitive Complexity was not one of the
+121. Both studies are about human readers: knots reports the metric as
+specified and makes no claim that a score predicts how well a given
+developer will understand a function.
+
 Key differences from McCabe:
 
 - Nested structures add more than flat ones (nesting penalty)
